@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#101010"><meta name="description" content="URBAN — متجر ملابس رجالي معاصر">
+  <title>URBAN — Wear Your Story</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800;900&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+  <div class="announcement"><span data-i18n="announce">شحن مجاني للطلبات فوق 1500 جنيه — لفترة محدودة</span><span class="announce-mark">✦</span></div>
+  <header class="header" id="top">
+    <button class="icon-btn mobile-menu" id="menuBtn" aria-label="Menu">☰</button>
+    <a class="logo" href="#top" aria-label="URBAN home"><span class="logo-symbol">U<span>.</span></span><span class="logo-name">URBAN<small>WEAR YOUR STORY</small></span></a>
+    <nav class="nav" id="nav">
+      <a href="#new" data-i18n="navNew">وصل حديثاً</a><a href="#shop" data-i18n="navShop">تسوق</a><a href="#collections" data-i18n="navCollections">المجموعات</a><a href="#story" data-i18n="navStory">قصتنا</a>
+    </nav>
+    <div class="header-actions">
+      <button class="icon-btn" id="searchBtn" aria-label="Search">⌕</button>
+      <button class="icon-btn" id="themeBtn" aria-label="Toggle theme">◐</button>
+      <button class="lang-btn" id="langBtn">EN</button>
+      <button class="cart-trigger" id="cartBtn"><span data-i18n="bag">الحقيبة</span><b id="cartCount">0</b></button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-image"></div><div class="hero-shade"></div>
+      <div class="hero-content reveal">
+        <p class="eyebrow"><span></span><span data-i18n="heroEyebrow">إصدار خريف / شتاء 2026</span></p>
+        <h1 data-i18n="heroTitle">ستايلك.<br><em>قواعدك.</em></h1>
+        <p class="hero-copy" data-i18n="heroCopy">قطع أساسية بتفاصيل مختلفة. صُممت للحركة، للحياة، ولكل لحظة تستحق الظهور.</p>
+        <div class="hero-buttons"><a class="btn btn-light" href="#shop" data-i18n="explore">اكتشف المجموعة <span>↙</span></a><a class="text-link" href="#story" data-i18n="ourStory">اعرف حكايتنا</a></div>
+      </div>
+      <div class="hero-side">EST. 2026 <i>—</i> CAIRO</div>
+      <div class="hero-bottom"><span>01 / 04</span><span class="scroll-line"></span><span data-i18n="scroll">اسحب للأسفل</span></div>
+    </section>
+
+    <section class="ticker"><div class="ticker-track"><span>OWN YOUR STYLE ✳ MOVE DIFFERENT ✳ BUILT FOR EVERYDAY ✳ </span><span>OWN YOUR STYLE ✳ MOVE DIFFERENT ✳ BUILT FOR EVERYDAY ✳ </span></div></section>
+
+    <section class="section products-section" id="new">
+      <div class="section-heading reveal"><div><p class="eyebrow dark-eyebrow" data-i18n="curated">مختار بعناية — 2026</p><h2 data-i18n="newTitle">الجديد <em>عندنا</em></h2></div><a class="under-link" href="#shop" data-i18n="viewAll">عرض كل المنتجات ↙</a></div>
+      <div class="category-pills" id="filters"><button class="pill active" data-filter="all" data-i18n="all">الكل</button><button class="pill" data-filter="tops" data-i18n="tops">تيشيرتات</button><button class="pill" data-filter="shirts" data-i18n="shirts">قمصان</button><button class="pill" data-filter="pants" data-i18n="pants">بناطيل</button><button class="pill" data-filter="outerwear" data-i18n="outerwear">جاكيتات</button></div>
+      <div class="product-grid" id="productGrid"></div>
+    </section>
+
+    <section class="editorial" id="collections">
+      <div class="editorial-photo reveal"></div><div class="editorial-copy reveal"><p class="eyebrow" data-i18n="drop">THE NEW DROP / 01</p><h2 data-i18n="editTitle">مش مجرد<br><em>لبس.</em></h2><p data-i18n="editCopy">كل قطعة ليها حضورها. خامات مختارة، قصّات مريحة، وتفاصيل صغيرة بتعمل فرق كبير.</p><a class="btn btn-dark" href="#shop" data-i18n="shopCollection">تسوق المجموعة <span>↙</span></a><span class="editorial-index">A—01</span></div>
+    </section>
+
+    <section class="section shop-section" id="shop"><div class="section-heading reveal"><div><p class="eyebrow dark-eyebrow" data-i18n="findFit">FIND YOUR FIT</p><h2 data-i18n="shopTitle">اختار <em>ستايلك</em></h2></div><div class="shop-tools"><input id="searchInput" type="search" placeholder="ابحث عن منتج..." data-placeholder="searchPlaceholder"><select id="sortSelect" aria-label="Sort"><option value="featured" data-i18n="featured">الأكثر تميزاً</option><option value="low" data-i18n="priceLow">السعر: الأقل أولاً</option><option value="high" data-i18n="priceHigh">السعر: الأعلى أولاً</option></select></div></div><div class="product-grid" id="shopGrid"></div></section>
+
+    <section class="manifesto" id="story"><div class="manifesto-bg"></div><div class="manifesto-content reveal"><p class="eyebrow">URBAN / PHILOSOPHY</p><h2 data-i18n="manifestoTitle">كن أنت.<br><em>بلا اعتذار.</em></h2><p data-i18n="manifestoCopy">نؤمن إن الأناقة مش في اتباع الترند، لكن في إنك تلاقي طريقتك الخاصة وتعيشها كل يوم.</p></div></section>
+
+    <section class="benefits"><div class="benefit"><span>01</span><b data-i18n="benefit1">خامات مختارة</b><small data-i18n="benefit1s">راحة وجودة تلاحظها</small></div><div class="benefit"><span>02</span><b data-i18n="benefit2">شحن سريع</b><small data-i18n="benefit2s">لكل محافظات مصر</small></div><div class="benefit"><span>03</span><b data-i18n="benefit3">استبدال سهل</b><small data-i18n="benefit3s">خلال 14 يوم من الاستلام</small></div><div class="benefit"><span>04</span><b data-i18n="benefit4">دفع آمن</b><small data-i18n="benefit4s">اختار الطريقة المناسبة لك</small></div></section>
+  </main>
+
+  <footer class="footer"><div class="footer-top"><a class="logo footer-logo" href="#top"><span class="logo-symbol">U<span>.</span></span><span class="logo-name">URBAN<small>WEAR YOUR STORY</small></span></a><div><p class="footer-title" data-i18n="newsletter">خليك في الصورة</p><p data-i18n="newsletterCopy">اشترك ليصلك كل جديد وعروضنا الحصرية.</p><form id="newsletterForm"><input type="email" required placeholder="Email address"><button aria-label="Subscribe">↗</button></form></div><div class="footer-links"><a href="#shop" data-i18n="navShop">تسوق</a><a href="#story" data-i18n="navStory">قصتنا</a><a href="mailto:hello@urban.example">Contact</a><a href="#top">Instagram ↗</a></div></div><div class="footer-bottom"><span>© 2026 URBAN. ALL RIGHTS RESERVED.</span><span>MADE TO MOVE DIFFERENT.</span></div></footer>
+
+  <div class="overlay" id="overlay"></div><aside class="cart-drawer" id="cartDrawer"><div class="drawer-head"><h3 data-i18n="yourBag">حقيبتك</h3><button class="close-btn" id="closeCart">×</button></div><div class="cart-items" id="cartItems"></div><div class="cart-foot"><div class="subtotal"><span data-i18n="subtotal">الإجمالي</span><b id="subtotal">0 ج.م</b></div><p data-i18n="shippingNote">الشحن يُحسب عند تأكيد الطلب.</p><button class="btn btn-dark checkout" id="checkoutBtn" data-i18n="checkout">إتمام الطلب <span>↗</span></button></div></aside>
+  <div class="toast" id="toast"></div>
+  <div class="modal" id="productModal"><button class="close-btn modal-close" id="closeModal">×</button><div id="modalContent"></div></div>
+  <script src="assets/script.js"></script>
+</body></html>
